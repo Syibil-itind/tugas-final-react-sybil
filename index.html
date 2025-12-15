@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Tugas React JS</title>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; background: #f0f2f5; padding: 20px; color: #333; }
+        .container { max-width: 900px; margin: 0 auto; }
+        header { text-align: center; margin-bottom: 40px; }
+        h1 { color: #0070f3; margin-bottom: 10px; }
+        .subtitle { color: #666; font-size: 1.1em; }
+        
+        .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }
+        
+        .card { 
+            background: white; 
+            padding: 20px; 
+            border-radius: 12px; 
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05); 
+            transition: transform 0.2s, box-shadow 0.2s;
+            border: 1px solid #eaeaea;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        
+        .card:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0,0,0,0.1); border-color: #0070f3; }
+        
+        .card h3 { margin-top: 0; color: #333; font-size: 1.2em; }
+        .card p { color: #666; font-size: 0.9em; line-height: 1.5; flex-grow: 1; }
+        
+        .btn { 
+            display: block; 
+            text-align: center; 
+            background: #0070f3; 
+            color: white; 
+            text-decoration: none; 
+            padding: 10px; 
+            border-radius: 6px; 
+            margin-top: 15px; 
+            font-weight: 600; 
+            transition: background 0.2s;
+        }
+        .btn:hover { background: #0056b3; }
+        
+        .warning { color: #e00; font-size: 0.8em; font-style: italic; margin-top: 5px; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Portofolio Praktikum Web Modern</h1>
+            <p class="subtitle">Nama: <b>SYBIL AUZI</b> | NIM: <b>4233250026</b></p>
+        </header>
+
+        <div class="grid">
+            <div class="card">
+                <h3>Praktik 2: Dasar React</h3>
+                <p>Instalasi Vite, struktur folder, dan komponen dasar.</p>
+                <a href="https://semua-praktik-react.vercel.app/" class="btn" target="_blank">Buka Tugas</a>
+            </div>
+
+            <div class="card">
+                <h3>Praktik 3: Komponen & Props</h3>
+                <p>Membuat komponen reusable dan mengirim data via props.</p>
+                <a href="https://semua-praktik-react-dvv6.vercel.app/" class="btn" target="_blank">Buka Tugas</a>
+            </div>
+
+            <div class="card">
+                <h3>Praktik 4: Event Handling</h3>
+                <p>Menangani interaksi user seperti klik tombol dan input.</p>
+                <a href="https://semua-praktik-react-lbk4.vercel.app/" class="btn" target="_blank">Buka Tugas</a>
+            </div>
+
+            <div class="card">
+                <h3>Praktik 5: State (useState)</h3>
+                <p>Manajemen state lokal untuk interaktivitas.</p>
+                <a href="https://semua-praktik-react-8py3.vercel.app/" class="btn" target="_blank">Buka Tugas</a>
+            </div>
+
+            <div class="card">
+                <h3>Praktik 6: useEffect Lifecycle</h3>
+                <p>Memahami siklus hidup komponen dan side effects.</p>
+                <a href="https://semua-praktik-react-olnk.vercel.app/" class="btn" target="_blank">Buka Tugas</a>
+            </div>
+
+            <div class="card">
+                <h3>Praktik 7: Data Fetching</h3>
+                <p>Mengambil data dari API eksternal (JSONPlaceholder).</p>
+                <a href="https://semua-praktik-react-1ctz.vercel.app/" class="btn" target="_blank">Buka Tugas</a>
+            </div>
+
+            <div class="card">
+                <h3>Praktik 8: React Router</h3>
+                <p>Navigasi dasar antar halaman (SPA).</p>
+                <a href="https://semua-praktik-react-kylo.vercel.app/" class="btn" target="_blank">Buka Tugas</a>
+            </div>
+
+            <div class="card">
+                <h3>Praktik 8: Protected Routes</h3>
+                <p>Implementasi Login/Logout dan proteksi halaman.</p>
+                <a href="https://semua-praktik-react-zkj2.vercel.app/" class="btn" target="_blank">Buka Tugas</a>
+            </div>
+
+            <div class="card">
+                <h3>Praktik 9: Global State</h3>
+                <p>Pengenalan Context API atau manajemen state sederhana.</p>
+                <a href="https://semua-praktik-react-pcoj.vercel.app/" class="btn" target="_blank">Buka Tugas</a>
+            </div>
+
+            <div class="card">
+                <h3>Praktik 10: Styling</h3>
+                <p>Implementasi CSS Modules, Tailwind, dan Material UI.</p>
+                <a href="https://semua-praktik-react-jmi3.vercel.app/" class="btn" target="_blank">Buka Tugas</a>
+            </div>
+
+            <div class="card">
+                <h3>Praktik 11: Custom Hooks</h3>
+                <p>Membuat hooks sendiri (useCounter, useForm, dll).</p>
+                <a href="https://semua-praktik-react-xali.vercel.app/" class="btn" target="_blank">Buka Tugas</a>
+            </div>
+
+            <div class="card">
+                <h3>Praktik 12: Redux Toolkit</h3>
+                <p>State Management global yang modern dan scalable.</p>
+                <a href="https://semua-praktik-react-part2.vercel.app/" class="btn" target="_blank">Buka Tugas</a>
+            </div>
+
+            <div class="card">
+                <h3>Praktik 13: Project CRUD</h3>
+                <p>UI Aplikasi Manajemen Produk.</p>
+                <p class="warning">*Hanya Frontend (Backend PHP tidak aktif di Vercel)</p>
+                <a href="https://semua-praktik-react-part2-xgs6.vercel.app/" class="btn" target="_blank">Buka Tugas</a>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
